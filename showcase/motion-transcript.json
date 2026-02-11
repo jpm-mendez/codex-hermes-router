@@ -1,0 +1,7 @@
+{
+  "command": "bash bin/hermes-worker scout --help",
+  "exit": 0,
+  "output": "hermes-worker <mode> [--repo PATH] [--task-file FILE] [--tier TIER] [--model MODEL] [--provider PROVIDER]\n\nModes:\n  scout       Mutation-guarded repository/source/history exploration.\n  research    Mutation-guarded web + repository research.\n  review      Mutation-guarded first-pass review of diffs/logs/test output.\n  prototype   Experimental implementation in an exact-HEAD Git worktree.\n  doctor      Deterministic environment check; no LLM call.\n  stats       Deterministic local usage summary; no LLM call.\n\nTask input:\n  --task-file FILE   Read task from FILE.\n  stdin              If --task-file is omitted and stdin is piped.\n  remaining args     Otherwise joined as the task text.\n\nWorker tier:\n  --tier TIER        inherit (default), fast, or strong.\n                     fast/strong read user-local model configuration.\n\nEnvironment overrides:\n  HERMES_BIN                 Hermes executable (default: hermes)\n  HERMES_WORKER_MODEL        Optional model override\n  HERMES_WORKER_PROVIDER     Optional provider override\n  HERMES_WORKER_STATE_ROOT   Override log/state directory\n  HERMES_WORKER_MODELS_CONFIG Override tier configuration file\n",
+  "stderr": "",
+  "sourceHead": "36d0bf560e3dcd99f1eadcaffe97da7af2d469cc"
+}
