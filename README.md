@@ -1,7 +1,7 @@
 # codex-hermes-router
 
-<img src="./showcase/assets/codex-x-hermes.png"
-     alt="Codex x Hermes"
+<img src="./showcase/assets/codex-hermes-static-banner.webp"
+     alt="Codex × Hermes"
      width="100%">
 
 Delegate bounded work to Hermes while Codex keeps final authority.
