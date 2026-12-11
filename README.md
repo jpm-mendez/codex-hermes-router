@@ -1,6 +1,6 @@
 # codex-hermes-router
 
-<img src="./showcase/assets/codex-hermes-static-banner.webp"
+<img src="./showcase/assets/codex-hermes-banner.svg"
      alt="Codex × Hermes"
      width="100%">
 

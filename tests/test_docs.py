@@ -27,7 +27,7 @@ class DocumentationTests(unittest.TestCase):
         self.assertEqual(struct.unpack(">II", data[16:24]), (2048, 682))
 
         readme = README.read_text(encoding="utf-8")
-        self.assertIn('src="./showcase/assets/codex-hermes-static-banner.webp"', readme)
+        self.assertIn('src="./showcase/assets/codex-hermes-banner.svg"', readme)
         self.assertIn('alt="Codex × Hermes"', readme)
 
     def test_route_svg_is_self_contained_and_accessible(self):
